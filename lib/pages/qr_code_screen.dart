@@ -36,7 +36,7 @@ class _QrCodeScreenState extends State<QrCodeScreen> {
             padding: const EdgeInsets.only(right: 20.0),
             child: GestureDetector(
               onTap: (){
-                
+
               },
               child: CircleAvatar(
                 backgroundColor: Colors.blueAccent,
